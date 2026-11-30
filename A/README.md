@@ -81,4 +81,6 @@ Kết quả dựa trên một kho ảnh, một mô hình và một seed đối c
 
 Đã kiểm tra rằng FiftyOne nạp đủ 500 ảnh cùng hai lớp dự đoán và điểm nghi bỏ sót. Khi trình bày có thể lọc `role = pool`, xếp `missed_score` giảm dần và bật `pred_full` cùng `top_suspect` để giải thích hai ảnh đứng đầu. Ba ảnh đối chiếu ở trên dùng được khi trình bày ngoại tuyến.
 
-Mã nhóm và phân công của từng thành viên chờ nhóm xác nhận. Các số liệu trong báo cáo là kết quả của lần chạy đã kiểm chứng.
+**Nhóm đề A: Lưu Nhật Nam**
+
+Các số liệu trong báo cáo là kết quả của lần chạy đã kiểm chứng.
