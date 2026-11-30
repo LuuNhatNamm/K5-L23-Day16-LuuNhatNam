@@ -2,9 +2,9 @@
   "schema": "day16-codex-v1",
   "group_id": "",
   "track": "A",
-  "status": "draft",
+  "status": "partial",
   "protocol": {
-    "pool": "BDD100K Object Detection val, revision 8815413, 400 anh pool",
+    "pool": "BDD100K Object Detection val, revision 8815413, 400 ảnh pool",
     "evaluation_unit": "image",
     "baseline": {
       "name": "Chọn ngẫu nhiên không hoàn lại",
