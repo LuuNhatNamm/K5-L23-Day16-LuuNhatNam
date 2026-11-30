@@ -1,0 +1,2027 @@
+{
+  "dataset": "BDD100K",
+  "source_split": "val",
+  "source_release": "bdd100k_labels.zip per-image JSON via dronefreak/BDD100K at 8815413",
+  "role": "dev",
+  "bbox_format": "[x_min, y_min, x_max, y_max] in original image pixels",
+  "images": [
+    {
+      "sample_id": "c70f6d09-efd1a01f",
+      "file_name": "c70f6d09-efd1a01f.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            58.80682,
+            178.277321,
+            98.181813,
+            303.152307
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            14.931826,
+            182.777321,
+            59.931823,
+            311.027305
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            997.056703,
+            216.527317,
+            1015.0567,
+            259.277313
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            974.556705,
+            206.402318,
+            992.556703,
+            264.902311
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            624.681749,
+            191.77732,
+            675.034937,
+            374.326213
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            218.5568,
+            186.15232,
+            234.306798,
+            235.652311
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "beced1e4-8d82da4e",
+      "file_name": "beced1e4-8d82da4e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c321b69d-0043bcac",
+      "file_name": "c321b69d-0043bcac.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b3e72283-d1f9593d",
+      "file_name": "b3e72283-d1f9593d.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c433e2aa-a0c604de",
+      "file_name": "c433e2aa-a0c604de.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c89ee093-58ed3db1",
+      "file_name": "c89ee093-58ed3db1.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            697.49451,
+            179.676582,
+            711.219803,
+            197.145139
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            549.011779,
+            154.721501,
+            561.489319,
+            177.181074
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            111.05011,
+            96.077062,
+            124.775403,
+            122.279896
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "be832d0b-0ed20122",
+      "file_name": "be832d0b-0ed20122.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b88b6624-e1aabf99",
+      "file_name": "b88b6624-e1aabf99.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bcbbfd82-1ca5bba1",
+      "file_name": "bcbbfd82-1ca5bba1.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b6ba23a1-98fd0d6b",
+      "file_name": "b6ba23a1-98fd0d6b.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b1e1a7b8-a7426a97",
+      "file_name": "b1e1a7b8-a7426a97.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b61459f8-ae92ce64",
+      "file_name": "b61459f8-ae92ce64.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c0e631f4-cf85b543",
+      "file_name": "c0e631f4-cf85b543.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "beced1e4-e2532a6e",
+      "file_name": "beced1e4-e2532a6e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            528.477834,
+            397.295393,
+            544.719469,
+            432.277377
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c90c8198-f73aed79",
+      "file_name": "c90c8198-f73aed79.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bab48a4e-2f184c90",
+      "file_name": "bab48a4e-2f184c90.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bfa5fc6e-e4c87cf7",
+      "file_name": "bfa5fc6e-e4c87cf7.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c9240f77-08db8836",
+      "file_name": "c9240f77-08db8836.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            145.275912,
+            387.302595,
+            176.16574,
+            449.948802
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            429.275319,
+            381.055072,
+            445.749909,
+            412.506558
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b32661a1-57c937fe",
+      "file_name": "b32661a1-57c937fe.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b3d67c06-57b140bf",
+      "file_name": "b3d67c06-57b140bf.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c692ed67-1f8ee968",
+      "file_name": "c692ed67-1f8ee968.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            796.524896,
+            301.440111,
+            819.251533,
+            346.893385
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b83ec6be-953a634b",
+      "file_name": "b83ec6be-953a634b.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1106.82078,
+            250.095482,
+            1200.79613,
+            477.663243
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bdb95837-032891c3",
+      "file_name": "bdb95837-032891c3.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c8c97803-75867166",
+      "file_name": "c8c97803-75867166.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b3c2f984-a6fb75a4",
+      "file_name": "b3c2f984-a6fb75a4.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b98578b9-f52d7f86",
+      "file_name": "b98578b9-f52d7f86.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bb1b7e42-9608265e",
+      "file_name": "bb1b7e42-9608265e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            951.981372,
+            358.087249,
+            975.606355,
+            415.462209
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            924.98139,
+            354.71225,
+            953.668871,
+            430.649698
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b5f7a789-c02a194e",
+      "file_name": "b5f7a789-c02a194e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c4e00603-9f2734d0",
+      "file_name": "c4e00603-9f2734d0.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b7fcda2b-2e4d36ef",
+      "file_name": "b7fcda2b-2e4d36ef.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            453.877137,
+            303.188313,
+            464.366355,
+            339.900573
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            523.805251,
+            310.181124,
+            534.294468,
+            338.15237
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            527.301657,
+            299.691906,
+            558.769308,
+            362.62721
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            502.826817,
+            290.950893,
+            525.553454,
+            364.375414
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            474.855572,
+            289.20269,
+            504.57502,
+            367.871818
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b55bd14f-50306d5f",
+      "file_name": "b55bd14f-50306d5f.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "ba1612fa-624ac188",
+      "file_name": "ba1612fa-624ac188.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c1f35f18-419afa5e",
+      "file_name": "c1f35f18-419afa5e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b5c6d506-d687e2ab",
+      "file_name": "b5c6d506-d687e2ab.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b7df0c5f-293b7be6",
+      "file_name": "b7df0c5f-293b7be6.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            126.379696,
+            230.480919,
+            137.316401,
+            265.721411
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b94eb13b-6189d792",
+      "file_name": "b94eb13b-6189d792.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b5a09124-8d4e6518",
+      "file_name": "b5a09124-8d4e6518.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b56c225e-a71598cd",
+      "file_name": "b56c225e-a71598cd.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b7e17f40-859096c9",
+      "file_name": "b7e17f40-859096c9.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c9c4d608-4555cd80",
+      "file_name": "c9c4d608-4555cd80.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c31c9630-bb223690",
+      "file_name": "c31c9630-bb223690.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1041.370178,
+            266.190764,
+            1064.584353,
+            322.35409
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            926.048149,
+            267.688452,
+            936.53197,
+            295.395699
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            960.494989,
+            266.939608,
+            979.964942,
+            301.386453
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            977.718409,
+            267.620376,
+            994.941829,
+            311.802192
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            993.44414,
+            266.871531,
+            1008.421027,
+            311.053348
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c1f8d9b3-2b52f21e",
+      "file_name": "c1f8d9b3-2b52f21e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c9fcc762-bf7c7c67",
+      "file_name": "c9fcc762-bf7c7c67.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c579ded4-2bdbcd45",
+      "file_name": "c579ded4-2bdbcd45.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b499ff48-31afe322",
+      "file_name": "b499ff48-31afe322.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            96.434672,
+            379.615853,
+            119.395308,
+            439.313508
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1202.218954,
+            360.328933,
+            1228.241008,
+            435.333678
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1075.170099,
+            371.962307,
+            1098.130735,
+            440.844217
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1098.130735,
+            370.431599,
+            1131.806336,
+            442.374925
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1139.459881,
+            367.37018,
+            1159.359099,
+            440.844217
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1144.05196,
+            364.308762,
+            1171.604724,
+            446.967052
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c0e701ee-58d60493",
+      "file_name": "c0e701ee-58d60493.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b5fca52d-b459be9c",
+      "file_name": "b5fca52d-b459be9c.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            867.086502,
+            256.435849,
+            883.977484,
+            288.682272
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b83ec6be-edf04b3c",
+      "file_name": "b83ec6be-edf04b3c.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bfe98b68-b1125889",
+      "file_name": "bfe98b68-b1125889.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bda2a452-dd99ae7d",
+      "file_name": "bda2a452-dd99ae7d.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bdae005f-1c0f2e8b",
+      "file_name": "bdae005f-1c0f2e8b.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b750dfba-288937b9",
+      "file_name": "b750dfba-288937b9.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            738.975779,
+            294.157896,
+            755.602095,
+            349.152633
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            728.744199,
+            292.878949,
+            740.254725,
+            350.431581
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            712.117883,
+            296.715792,
+            732.58104,
+            342.757897
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            701.886303,
+            291.600002,
+            712.117883,
+            345.31579
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            782.45999,
+            282.64737,
+            810.596832,
+            378.568423
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1075.338936,
+            204.631579,
+            1187.886305,
+            427.168422
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            994.765253,
+            313.342107,
+            1228.812621,
+            570.410529
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            939.770516,
+            289.042107,
+            1034.41262,
+            399.031581
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            252.975775,
+            274.973686,
+            267.044198,
+            305.668423
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            245.302091,
+            263.463159,
+            258.091565,
+            303.110527
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bb01eaee-b8f0ebe3",
+      "file_name": "bb01eaee-b8f0ebe3.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bbc357f2-ddaa5e79",
+      "file_name": "bbc357f2-ddaa5e79.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c3f1aefa-b66cbd5d",
+      "file_name": "c3f1aefa-b66cbd5d.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            198.271877,
+            312.814556,
+            232.531695,
+            395.038116
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bba4ee51-616d23a7",
+      "file_name": "bba4ee51-616d23a7.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            687.103239,
+            351.930929,
+            697.158407,
+            392.151606
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            755.813566,
+            360.310235,
+            769.220458,
+            378.744716
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b6af8c92-ba98fb91",
+      "file_name": "b6af8c92-ba98fb91.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c0b7212e-40f23e1e",
+      "file_name": "c0b7212e-40f23e1e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b2331b83-a28e6b57",
+      "file_name": "b2331b83-a28e6b57.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            747.314069,
+            335.260433,
+            758.062877,
+            370.577945
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            882.441942,
+            338.331521,
+            905.475101,
+            413.573177
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c2a0e52f-bed5a09e",
+      "file_name": "c2a0e52f-bed5a09e.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            539.459987,
+            308.226317,
+            570.154724,
+            390.078949
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            577.828407,
+            304.389475,
+            609.802092,
+            388.800002
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c0eab4d0-f30a0b42",
+      "file_name": "c0eab4d0-f30a0b42.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            35.726462,
+            326.328415,
+            63.668957,
+            404.16822
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c664605e-abd72a76",
+      "file_name": "c664605e-abd72a76.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b5c12993-1b9c5f96",
+      "file_name": "b5c12993-1b9c5f96.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "baf567e1-5ffa6b77",
+      "file_name": "baf567e1-5ffa6b77.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b6a7a3ef-1151ebda",
+      "file_name": "b6a7a3ef-1151ebda.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c54abf2f-cd3f73dc",
+      "file_name": "c54abf2f-cd3f73dc.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b7c5b8ef-5c9960a8",
+      "file_name": "b7c5b8ef-5c9960a8.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b5046f1e-7b9d98d0",
+      "file_name": "b5046f1e-7b9d98d0.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c24e7c72-c2ea97f0",
+      "file_name": "c24e7c72-c2ea97f0.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c933ade8-f63b2db4",
+      "file_name": "c933ade8-f63b2db4.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c70f6d09-3bcec902",
+      "file_name": "c70f6d09-3bcec902.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b1d10d08-da110fcb",
+      "file_name": "b1d10d08-da110fcb.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            302.294318,
+            383.39973,
+            314.10681,
+            400.274719
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bc7bc1e5-2c8a6abe",
+      "file_name": "bc7bc1e5-2c8a6abe.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            986.973448,
+            334.398083,
+            1039.379118,
+            403.024556
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c6e3fc7e-9262d8ed",
+      "file_name": "c6e3fc7e-9262d8ed.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c0677163-55a2f724",
+      "file_name": "c0677163-55a2f724.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bc6dd79a-fa684758",
+      "file_name": "bc6dd79a-fa684758.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b6770025-04eaf87d",
+      "file_name": "b6770025-04eaf87d.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            302.439093,
+            419.568683,
+            312.92831,
+            466.77016
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            291.949876,
+            414.324074,
+            300.69089,
+            472.01477
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            276.216051,
+            412.575872,
+            288.453471,
+            473.762972
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            316.424715,
+            414.324074,
+            333.906746,
+            473.762972
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            329.361416,
+            415.023355,
+            350.33985,
+            479.706859
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            234.958463,
+            415.023359,
+            259.433302,
+            472.71405
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            63.634584,
+            385.303908,
+            112.584263,
+            554.879585
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            91.60583,
+            376.562893,
+            149.296524,
+            562.921317
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            0.69928,
+            393.345642,
+            14.684904,
+            506.978826
+          ],
+          "occluded": false,
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "sample_id": "c503e333-c84c1f79",
+      "file_name": "c503e333-c84c1f79.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1099.837227,
+            355.959343,
+            1114.163766,
+            374.694045
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bae16c60-c2949e41",
+      "file_name": "bae16c60-c2949e41.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b7ec9c7e-cfdf4a45",
+      "file_name": "b7ec9c7e-cfdf4a45.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            740.987747,
+            298.688705,
+            769.193937,
+            371.430985
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            907.255815,
+            292.750559,
+            922.101179,
+            316.503141
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            822.637245,
+            285.327879,
+            850.843436,
+            328.379432
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            173.69075,
+            329.77914,
+            187.051577,
+            357.985331
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            394.886663,
+            319.387385,
+            411.216563,
+            353.531722
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            381.525836,
+            319.387385,
+            393.402127,
+            335.717285
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            163.298996,
+            323.840994,
+            179.628895,
+            349.078112
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            133.608269,
+            326.810068,
+            154.391777,
+            363.923478
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            121.731979,
+            323.840994,
+            138.061877,
+            355.016257
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            97.979398,
+            323.840994,
+            120.247443,
+            390.645129
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            32.659799,
+            334.515513,
+            56.41238,
+            392.412429
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            54.927844,
+            328.577366,
+            80.164962,
+            380.536136
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bffe8c14-18cf493f",
+      "file_name": "bffe8c14-18cf493f.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            484.00392,
+            322.336631,
+            512.944361,
+            369.240104
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            511.946413,
+            320.34074,
+            521.925878,
+            366.246265
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            435.104556,
+            312.357169,
+            452.069641,
+            351.277072
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            234.517364,
+            317.346901,
+            246.492719,
+            331.318148
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            223.539956,
+            316.348955,
+            234.517364,
+            329.322255
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            280.422891,
+            311.359223,
+            293.396191,
+            329.322255
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            262.459859,
+            311.359223,
+            275.433159,
+            329.322255
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            971.001679,
+            324.332523,
+            988.964711,
+            341.297609
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            935.075613,
+            312.357169,
+            946.053023,
+            346.287341
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            915.116691,
+            320.34074,
+            933.079723,
+            338.303772
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            831.289207,
+            310.361277,
+            846.2584,
+            330.320201
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            871.207056,
+            313.355116,
+            888.172142,
+            330.320201
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c1d9b74d-56311612",
+      "file_name": "c1d9b74d-56311612.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            634.836155,
+            308.095411,
+            648.468695,
+            339.450253
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b255cd6c-82c804d4",
+      "file_name": "b255cd6c-82c804d4.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            291.294274,
+            373.116427,
+            322.761923,
+            444.792746
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bdae464f-1fc229cc",
+      "file_name": "bdae464f-1fc229cc.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1039.959673,
+            243.918481,
+            1057.592334,
+            333.183827
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1053.184167,
+            245.020521,
+            1079.633158,
+            325.46954
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            987.061691,
+            256.408285,
+            1003.592311,
+            306.000144
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1006.898434,
+            237.673582,
+            1044.367839,
+            342.367506
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            1009.102515,
+            248.693994,
+            1028.93926,
+            339.061381
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b332df78-d6228140",
+      "file_name": "b332df78-d6228140.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b98e3a45-2af2c615",
+      "file_name": "b98e3a45-2af2c615.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bd626633-996f4be9",
+      "file_name": "bd626633-996f4be9.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c8a5c2cd-c1d58c72",
+      "file_name": "c8a5c2cd-c1d58c72.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "bd14a97d-cb209ed9",
+      "file_name": "bd14a97d-cb209ed9.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            914.603713,
+            427.979637,
+            945.797564,
+            476.642044
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "baeb1657-6169cccd",
+      "file_name": "baeb1657-6169cccd.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b4c86653-91c24c62",
+      "file_name": "b4c86653-91c24c62.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            749.345474,
+            366.995017,
+            757.023194,
+            382.350457
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "c93b0369-a0cb051b",
+      "file_name": "c93b0369-a0cb051b.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b58436bb-5790dfd3",
+      "file_name": "b58436bb-5790dfd3.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b334b56d-2ce33cd7",
+      "file_name": "b334b56d-2ce33cd7.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b9d47fe7-858753e0",
+      "file_name": "b9d47fe7-858753e0.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            96.451224,
+            261.796177,
+            126.405019,
+            336.680667
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            66.497428,
+            264.791557,
+            91.958154,
+            335.182978
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            845.29613,
+            273.777696,
+            861.770718,
+            323.20146
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            879.742995,
+            282.763834,
+            891.724514,
+            320.206079
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            866.263788,
+            278.270765,
+            878.245306,
+            321.703769
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            821.333093,
+            278.270765,
+            833.314612,
+            320.206079
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            148.870368,
+            257.902186,
+            165.344955,
+            271.381396
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            888.729136,
+            278.869843,
+            909.696793,
+            325.298229
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            909.696793,
+            280.367534,
+            923.176001,
+            314.814399
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            920.180621,
+            284.860604,
+            930.66445,
+            317.809779
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            927.66907,
+            280.367534,
+            945.641347,
+            313.316708
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            830.319234,
+            281.865224,
+            843.798441,
+            322.302849
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            813.844646,
+            278.869843,
+            824.328473,
+            319.307469
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            797.370058,
+            283.362915,
+            809.351576,
+            320.80516
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            780.89547,
+            283.362915,
+            794.374678,
+            316.31209
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            770.41164,
+            281.865224,
+            782.393159,
+            308.823641
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            762.923191,
+            278.869843,
+            777.90009,
+            310.32133
+          ],
+          "occluded": true,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "bda60c48-07ab78ed",
+      "file_name": "bda60c48-07ab78ed.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c7922063-76dde2db",
+      "file_name": "c7922063-76dde2db.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": [
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            670.644782,
+            351.189381,
+            688.274772,
+            375.871367
+          ],
+          "occluded": true,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            643.142008,
+            352.364714,
+            660.771997,
+            407.605346
+          ],
+          "occluded": false,
+          "truncated": false
+        },
+        {
+          "category": "person",
+          "bbox_xyxy": [
+            617.28469,
+            347.663384,
+            638.440677,
+            402.904016
+          ],
+          "occluded": false,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "sample_id": "b566fee4-453e3805",
+      "file_name": "b566fee4-453e3805.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "b3d264b3-fbaef5ac",
+      "file_name": "b3d264b3-fbaef5ac.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    },
+    {
+      "sample_id": "c4552519-f5897060",
+      "file_name": "c4552519-f5897060.jpg",
+      "width": 1280,
+      "height": 720,
+      "annotations": []
+    }
+  ]
+}

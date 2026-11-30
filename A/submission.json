@@ -1,0 +1,22 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "",
+  "track": "A",
+  "status": "draft",
+  "protocol": {
+    "pool": "BDD100K Object Detection val, revision 8815413, 400 anh pool",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "Chọn ngẫu nhiên không hoàn lại",
+      "seed": 243
+    },
+    "proposed": {
+      "name": "Xếp hạng theo chênh lệch dự đoán RT-DETR-R18 giữa ảnh gốc và 4 ô cắt",
+      "seed": null
+    },
+    "split_rule": "Tách 100 ảnh dev và 400 ảnh pool theo mã ảnh với seed 243 và 244, không lọc theo nhãn.",
+    "verification_rule": "Khóa 30 ảnh mỗi cách trước khi mở nhãn pool. Đối chiếu nhãn person với dự đoán toàn cảnh của PekingU/rtdetr_r18vd (revision ac77a11ff0170a41b771c03264987f8ce2b0d753), confidence >= 0.30 và IoU >= 0.50 để được tính là khớp.",
+    "k": 30,
+    "target_failure": "Ảnh có ít nhất một người đi bộ có box nhãn chuẩn cao dưới 40 px trên ảnh gốc mà không có box dự đoán toàn cảnh khớp."
+  }
+}
