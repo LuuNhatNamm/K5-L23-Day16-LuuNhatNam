@@ -1,6 +1,5 @@
 # Preserve the SHA-256 values recorded when the image lists were frozen.
 /A/data_manifest.csv -text
-/16/data_manifest.csv -text
-/16/predictions/pool.json -text
-/16/predictions/missed_scores.csv -text
-/16/evidence/selection_lock.json -text
+/A/predictions/pool.json -text
+/A/predictions/missed_scores.csv -text
+/A/evidence/selection_lock.json -text

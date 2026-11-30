@@ -336,14 +336,14 @@ REGENTS SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO, TH
     <section id="chay-lai" aria-labelledby="t-chay-lai">
       <h2 id="t-chay-lai">Kiểm tra và chạy lại</h2>
       <p>Trong FiftyOne, lọc <code>role = pool</code>, xếp <code>missed_score</code> giảm dần và bật <code>pred_full</code> cùng <code>top_suspect</code>. Đối chiếu các box với ảnh minh chứng và mã ảnh trong bảng kiểm chứng.</p>
-      <details><summary>Lệnh chạy lại từ thư mục dự án</summary><div class="inside"><pre class="reproduce"><code>python .\16\run_rtdetr.py dev
-python .\16\run_rtdetr.py pool
-python .\16\score_missed_people.py
-python .\16\verify_selection.py freeze
-python .\16\verify_selection.py verify
-python .\16\render_evidence.py
-python .\16\benchmark_day16.py
-&amp; .\16\.runtime\fiftyone\Scripts\python.exe .\16\view_predictions.py</code></pre><p class="small">Lệnh `freeze` chốt danh sách. Lệnh `verify` kiểm tra dữ liệu đầu vào rồi mới đọc nhãn của kho để xác minh. Để mở FiftyOne, dùng môi trường FiftyOne đã thiết lập trong dự án.</p></div></details>
+      <details><summary>Lệnh chạy lại từ thư mục dự án</summary><div class="inside"><pre class="reproduce"><code>python .\A\run_rtdetr.py dev
+python .\A\run_rtdetr.py pool
+python .\A\score_missed_people.py
+python .\A\verify_selection.py freeze
+python .\A\verify_selection.py verify
+python .\A\render_evidence.py
+python .\A\benchmark_day16.py
+&amp; .\A\.runtime\fiftyone\Scripts\python.exe .\A\view_predictions.py</code></pre><p class="small">Lệnh `freeze` chốt danh sách. Lệnh `verify` kiểm tra dữ liệu đầu vào rồi mới đọc nhãn của kho để xác minh. Để mở FiftyOne, dùng môi trường FiftyOne đã thiết lập trong dự án.</p></div></details>
     </section>
     <footer class="foot"><a href="#dau-trang">Về đầu báo cáo ↑</a></footer>
   </main>

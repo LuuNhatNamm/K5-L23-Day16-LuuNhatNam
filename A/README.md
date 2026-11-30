@@ -15,11 +15,11 @@ Lượt chạy dùng PyTorch 2.8.0 CPU, Torchvision 0.23.0, Transformers 5.14.1 
 Từ thư mục gốc repo, có thể chạy lại bước tính điểm và chốt danh sách từ kết quả dự đoán đã lưu. Lệnh chốt kiểm tra ID, thứ tự và SHA-256 của đầu vào. Bước xác minh lại từ nhãn cần tệp nhãn pool lưu cục bộ, đường dẫn ghi trong tài liệu kỹ thuật.
 
 ```powershell
-python .\16\score_missed_people.py
-python .\16\verify_selection.py freeze
+python .\A\score_missed_people.py
+python .\A\verify_selection.py freeze
 ```
 
-[Tài liệu kỹ thuật và hướng dẫn mở FiftyOne](../16/README.md) · [Mã chạy RT-DETR](../16/run_rtdetr.py) · [Bản tổng quan HTML](../16/Tong-quan-De-A.html)
+[Tài liệu kỹ thuật và hướng dẫn mở FiftyOne](KY-THUAT.md) · [Mã chạy RT-DETR](run_rtdetr.py) · [Bản tổng quan HTML](Tong-quan-De-A.html)
 
 ## Đối chứng và kết quả
 
@@ -65,7 +65,7 @@ Với cách xếp hạng, tỷ lệ 19/30 là **Precision@30**, tức số ảnh
 
 Trên mẫu này, thêm bốn ô cắt làm thời gian trung bình tăng **5,16 lần**. Kết quả thời gian phụ thuộc máy và tải hệ thống. Recall toàn kho, F1 và mAP cần một bộ đánh giá khác với nhãn được kiểm tra đầy đủ.
 
-Chạy lại từ thư mục gốc bằng `python .\16\benchmark_day16.py`. [Số đo từng ảnh và cấu hình benchmark](evidence/benchmark.json)
+Chạy lại từ thư mục gốc bằng `python .\A\benchmark_day16.py`. [Số đo từng ảnh và cấu hình benchmark](evidence/benchmark.json)
 
 ## Phân tích lỗi và bước tiếp theo
 

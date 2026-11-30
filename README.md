@@ -8,6 +8,6 @@ Hồ sơ nộp đặt trong [thư mục A](A/).
 - [Cấu hình bài nộp](A/submission.json) · [Manifest 500 ảnh](A/data_manifest.csv)
 - [60 lượt kiểm chứng](A/evidence/selected.csv) · [Số đo benchmark](A/evidence/benchmark.json)
 
-[Tài liệu và mã chạy trong thư mục 16](16/) · [Bản tổng quan HTML](16/Tong-quan-De-A.html)
+[Tài liệu kỹ thuật và lệnh chạy](A/KY-THUAT.md) · [Bản tổng quan HTML](A/Tong-quan-De-A.html)
 
-Dữ liệu BDD100K trong repo dùng cho mục đích giáo dục theo [điều khoản đi kèm](16/BDD100K-LICENSE.rst). Thư mục nhãn dùng để xác minh kho ứng viên được giữ ở máy. Repo có danh sách ảnh đã chốt, kết quả xác minh và ba ca minh chứng.
+Dữ liệu BDD100K trong repo dùng cho mục đích giáo dục theo [điều khoản đi kèm](A/BDD100K-LICENSE.rst). Thư mục nhãn dùng để xác minh kho ứng viên được giữ ở máy. Repo có danh sách ảnh đã chốt, kết quả xác minh và ba ca minh chứng.
